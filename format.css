@@ -23,8 +23,9 @@ header{
 }
 
 .logo {
-    color: white;
+    color: black;
     font-size: 28px;
+    font-style:italics;
 }
 
 .navbar ul {
